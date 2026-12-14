@@ -52,9 +52,9 @@ the cluster without a reviewed commit and an immutable artifact.
 
 | | |
 | --- | --- |
+| [service-backend](https://github.com/re8ch/service-backend) | Desired state, delivery and governance for the RE8CH cluster. |
 | [Emprico](https://github.com/re8ch/Emprico) | Empirical dataset of project history, pull requests, judgments and outcomes for training collaboration models |
 | [access-edge-members](https://github.com/re8ch/access-edge-members) | Private authorization boundary for access.re8ch.com consumers; no credentials or subscription data. |
 | [agent-town](https://github.com/re8ch/agent-town) | Public liveness status for RE8CH autonomous agents |
 | [headlamp-flux-static-github-ops](https://github.com/re8ch/headlamp-flux-static-github-ops) | Headlamp Flux overview from public cloud snapshots, with GitHub release evidence and fail-closed freshness. |
-| [service-backend](https://github.com/re8ch/service-backend) | Desired state, delivery and governance for the RE8CH cluster. |
 | [tool-distribution](https://github.com/re8ch/tool-distribution) | Public, machine-readable catalog of RE8CH platform tools and MCP endpoints. |
